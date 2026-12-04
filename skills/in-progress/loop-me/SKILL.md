@@ -5,6 +5,8 @@ disable-model-invocation: true
 argument-hint: "A workflow to design, or nothing to go find one"
 ---
 
+Before each question, check three things: **why now** (which prerequisite is settled, and which is still open), **decision** (what changes if the answer is A versus B), and **default** (what happens if the user skips it). If any is empty, do not ask: delete the question, or state it as a default.
+
 Run a stateful `/grilling` session whose only output is **workflow** specs. Use the grilling discipline (relentless, a round of questions at a time, a recommended answer attached to each) aimed at the vocabulary and goal below. Create, edit, and delete specs as the grilling resolves things.
 
 ## The loop lens
